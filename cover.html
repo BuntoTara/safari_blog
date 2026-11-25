@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>East Africa Safari Journal | Cover Page</title>
+
+  <style>
+    /* Cover page. A deep night sky colour makes the golden Big Five faces stand out like campfire embers. */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #1f130c;
+      color: #ffe9b8;
+      text-align: center;
+    }
+
+    /* The gold frame turns the whole page into a framed safari poster. */
+    .cover-frame {
+      margin: 18px auto;
+      width: 94%;
+      max-width: 1100px;
+      border: 5px double #e0a53a;
+      padding: 30px 20px 26px 20px;
+      background-color: #2b1a10;
+    }
+
+    .cover-kicker {
+      letter-spacing: 6px;
+      font-size: 14px;
+      color: #f4c987;
+      text-transform: uppercase;
+      margin: 0 0 6px 0;
+    }
+    .cover-title {
+      font-size: 50px;
+      margin: 0;
+      color: #ffd37a;
+      letter-spacing: 2px;
+    }
+    .cover-subtitle {
+      font-size: 22px;
+      font-style: italic;
+      margin: 8px 0 26px 0;
+      color: #f4c987;
+    }
+
+    /* Five cards sit side by side. Inline blocks keep the row simple and wrap gracefully on small screens. */
+    .face-card {
+      display: inline-block;
+      width: 178px;
+      margin: 8px 6px 14px 6px;
+      padding: 14px 6px 10px 6px;
+      vertical-align: top;
+      background-color: #3b2418;
+      border: 2px solid #e0a53a;
+      border-radius: 12px;
+      -webkit-transition: all 0.25s ease;
+      transition: all 0.25s ease;
+    }
+    .face-card:hover {
+      -webkit-transform: translateY(-6px);
+      transform: translateY(-6px);
+      box-shadow: 0 0 16px 4px rgba(255, 193, 7, 0.55);
+    }
+    .animal-face {
+      display: block;
+      margin: 0 auto;
+    }
+    .animal-name {
+      margin: 10px 0 2px 0;
+      font-size: 24px;
+      color: #ffd37a;
+    }
+    .animal-motto {
+      margin: 0;
+      font-size: 14px;
+      font-style: italic;
+      color: #e9c99a;
+    }
+
+    .cover-description {
+      width: 80%;
+      margin: 12px auto 24px auto;
+      font-size: 17px;
+      line-height: 1.6;
+      color: #f0dcc0;
+    }
+
+    .enter-button {
+      display: inline-block;
+      padding: 12px 30px;
+      background-color: #d2691e;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 28px;
+      border: 3px solid #ffd37a;
+    }
+    .enter-button:hover {
+      background-color: #b8470f;
+    }
+
+    /* Student details block. Replace the placeholders before taking the final screenshot. */
+    .student-details {
+      margin-top: 28px;
+      padding-top: 14px;
+      border-top: 2px dashed #8a6a3c;
+      font-size: 16px;
+      line-height: 1.8;
+      color: #f4c987;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="cover-frame">
+
+    <p class="cover-kicker">Welcome to the wild</p>
+    <h1 class="cover-title">East Africa Safari Journal</h1>
+    <p class="cover-subtitle">Meet the Big Five of Kenya, Tanzania, Uganda and Rwanda</p>
+
+    <!-- Each card holds one animal face drawn as an inline SVG, so no image files are needed. -->
+    <div class="face-row">
+
+      <!-- LION -->
+      <div class="face-card">
+        <svg class="animal-face" viewBox="0 0 200 200" width="156" height="156" role="img" aria-label="Illustrated lion face">
+          <circle cx="100" cy="100" r="98" fill="#f6d58e"/>
+          <!-- Mane, built from overlapping circles around the face -->
+          <circle cx="172.0" cy="104.0" r="24" fill="#a65a24"/>
+          <circle cx="165.8" cy="133.3" r="24" fill="#a65a24"/>
+          <circle cx="148.2" cy="157.5" r="24" fill="#a65a24"/>
+          <circle cx="122.2" cy="172.5" r="24" fill="#a65a24"/>
+          <circle cx="92.5" cy="175.6" r="24" fill="#a65a24"/>
+          <circle cx="64.0" cy="166.4" r="24" fill="#a65a24"/>
+          <circle cx="41.8" cy="146.3" r="24" fill="#a65a24"/>
+          <circle cx="29.6" cy="119.0" r="24" fill="#a65a24"/>
+          <circle cx="29.6" cy="89.0" r="24" fill="#a65a24"/>
+          <circle cx="41.8" cy="61.7" r="24" fill="#a65a24"/>
+          <circle cx="64.0" cy="41.6" r="24" fill="#a65a24"/>
+          <circle cx="92.5" cy="32.4" r="24" fill="#a65a24"/>
+          <circle cx="122.2" cy="35.5" r="24" fill="#a65a24"/>
+          <circle cx="148.2" cy="50.5" r="24" fill="#a65a24"/>
+          <circle cx="165.8" cy="74.7" r="24" fill="#a65a24"/>
+          <circle cx="100" cy="104" r="68" fill="#8b4a1e"/>
+          <!-- Ears -->
+          <circle cx="58" cy="60" r="15" fill="#e9b25f"/>
+          <circle cx="58" cy="60" r="7" fill="#c97b45"/>
+          <circle cx="142" cy="60" r="15" fill="#e9b25f"/>
+          <circle cx="142" cy="60" r="7" fill="#c97b45"/>
+          <!-- Face, eyes, muzzle, nose and mouth -->
+          <ellipse cx="100" cy="108" rx="48" ry="52" fill="#e9b25f"/>
+          <ellipse cx="80" cy="96" rx="8" ry="5.5" fill="#3b2314"/>
+          <ellipse cx="120" cy="96" rx="8" ry="5.5" fill="#3b2314"/>
+          <circle cx="82" cy="94.5" r="1.8" fill="#fff"/>
+          <circle cx="122" cy="94.5" r="1.8" fill="#fff"/>
+          <ellipse cx="100" cy="126" rx="27" ry="21" fill="#f7e3b8"/>
+          <path d="M86 112 Q100 108 114 112 Q108 128 100 128 Q92 128 86 112 Z" fill="#5a2d1a"/>
+          <path d="M100 128 L100 136 M100 136 Q90 146 79 138 M100 136 Q110 146 121 138" stroke="#5a2d1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="88" cy="132" r="1.6" fill="#8b4a1e"/>
+          <circle cx="112" cy="132" r="1.6" fill="#8b4a1e"/>
+        </svg>
+        <h3 class="animal-name">Lion</h3>
+        <p class="animal-motto">King of the savanna</p>
+      </div>
+
+      <!-- LEOPARD -->
+      <div class="face-card">
+        <svg class="animal-face" viewBox="0 0 200 200" width="156" height="156" role="img" aria-label="Illustrated leopard face">
+          <circle cx="100" cy="100" r="98" fill="#f7e7a6"/>
+          <!-- Ears -->
+          <circle cx="54" cy="58" r="18" fill="#e8b64c"/>
+          <circle cx="54" cy="58" r="10" fill="#2b1a10"/>
+          <circle cx="54" cy="56" r="4" fill="#f4eed8"/>
+          <circle cx="146" cy="58" r="18" fill="#e8b64c"/>
+          <circle cx="146" cy="58" r="10" fill="#2b1a10"/>
+          <circle cx="146" cy="56" r="4" fill="#f4eed8"/>
+          <!-- Head -->
+          <ellipse cx="100" cy="108" rx="58" ry="54" fill="#e8b64c"/>
+          <!-- Rosette spots -->
+          <circle cx="70" cy="72" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="100" cy="64" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="130" cy="72" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="58" cy="100" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="142" cy="100" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="66" cy="124" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="134" cy="124" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="88" cy="76" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="112" cy="76" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <circle cx="100" cy="84" r="5" fill="none" stroke="#3b2314" stroke-width="3.2"/>
+          <!-- Eyes and tear lines -->
+          <ellipse cx="78" cy="98" rx="9" ry="6.5" fill="#bfd96a"/>
+          <ellipse cx="122" cy="98" rx="9" ry="6.5" fill="#bfd96a"/>
+          <ellipse cx="78" cy="98" rx="2.6" ry="5.2" fill="#1b120c"/>
+          <ellipse cx="122" cy="98" rx="2.6" ry="5.2" fill="#1b120c"/>
+          <path d="M76 106 Q70 124 78 138 M124 106 Q130 124 122 138" stroke="#2b1a10" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <!-- Muzzle, nose and mouth -->
+          <ellipse cx="100" cy="130" rx="29" ry="21" fill="#faefcf"/>
+          <path d="M88 114 Q100 110 112 114 Q106 127 100 127 Q94 127 88 114 Z" fill="#d77f7f"/>
+          <path d="M100 127 L100 135 M100 135 Q91 144 81 137 M100 135 Q109 144 119 137" stroke="#2b1a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <circle cx="86" cy="132" r="1.5" fill="#2b1a10"/>
+          <circle cx="114" cy="132" r="1.5" fill="#2b1a10"/>
+        </svg>
+        <h3 class="animal-name">Leopard</h3>
+        <p class="animal-motto">Master of stealth</p>
+      </div>
+
+      <!-- ELEPHANT -->
+      <div class="face-card">
+        <svg class="animal-face" viewBox="0 0 200 200" width="156" height="156" role="img" aria-label="Illustrated elephant face">
+          <circle cx="100" cy="100" r="98" fill="#cfe3f1"/>
+          <!-- Big ears -->
+          <ellipse cx="38" cy="86" rx="36" ry="50" fill="#8a95a0"/>
+          <ellipse cx="38" cy="88" rx="22" ry="36" fill="#c9a5a5"/>
+          <ellipse cx="162" cy="86" rx="36" ry="50" fill="#8a95a0"/>
+          <ellipse cx="162" cy="88" rx="22" ry="36" fill="#c9a5a5"/>
+          <!-- Head and trunk -->
+          <ellipse cx="100" cy="84" rx="48" ry="56" fill="#9aa5b0"/>
+          <path d="M84 104 Q80 160 92 186 Q100 196 108 186 Q120 160 116 104 Z" fill="#9aa5b0"/>
+          <path d="M86 122 Q100 126 114 122 M86 138 Q100 142 114 138 M88 154 Q100 158 112 154 M90 170 Q100 174 110 170" stroke="#7f8a95" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <!-- Tusks -->
+          <path d="M80 118 Q58 140 68 166" stroke="#fbf8ee" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <path d="M120 118 Q142 140 132 166" stroke="#fbf8ee" stroke-width="9" fill="none" stroke-linecap="round"/>
+          <!-- Eyes and brow -->
+          <circle cx="76" cy="78" r="5.5" fill="#1d1d1d"/>
+          <circle cx="124" cy="78" r="5.5" fill="#1d1d1d"/>
+          <circle cx="77.8" cy="76.2" r="1.7" fill="#fff"/>
+          <circle cx="125.8" cy="76.2" r="1.7" fill="#fff"/>
+          <path d="M86 52 Q100 44 114 52" stroke="#8793a0" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h3 class="animal-name">Elephant</h3>
+        <p class="animal-motto">Gentle giant</p>
+      </div>
+
+      <!-- RHINO -->
+      <div class="face-card">
+        <svg class="animal-face" viewBox="0 0 200 200" width="156" height="156" role="img" aria-label="Illustrated rhino face">
+          <circle cx="100" cy="100" r="98" fill="#e6dcc8"/>
+          <!-- Ears -->
+          <ellipse cx="46" cy="62" rx="13" ry="20" transform="rotate(-25 46 62)" fill="#77736f"/>
+          <ellipse cx="46" cy="64" rx="6" ry="11" transform="rotate(-25 46 64)" fill="#b69a97"/>
+          <ellipse cx="154" cy="62" rx="13" ry="20" transform="rotate(25 154 62)" fill="#77736f"/>
+          <ellipse cx="154" cy="64" rx="6" ry="11" transform="rotate(25 154 64)" fill="#b69a97"/>
+          <!-- Head and snout -->
+          <rect x="36" y="64" width="128" height="104" rx="46" fill="#8a8683"/>
+          <rect x="54" y="116" width="92" height="60" rx="28" fill="#9d9894"/>
+          <!-- Horns, large one in front and small one behind -->
+          <path d="M92 126 Q98 98 106 70 Q112 100 118 126 Z" fill="#cbbfa6" stroke="#5d554a" stroke-width="2"/>
+          <path d="M84 100 Q88 88 94 78 Q96 92 98 104 Z" fill="#d9ceb7" stroke="#5d554a" stroke-width="1.8"/>
+          <!-- Eyes, nostrils and skin folds -->
+          <circle cx="62" cy="104" r="5" fill="#1d1a18"/>
+          <circle cx="138" cy="104" r="5" fill="#1d1a18"/>
+          <circle cx="63.6" cy="102.4" r="1.6" fill="#fff"/>
+          <circle cx="139.6" cy="102.4" r="1.6" fill="#fff"/>
+          <ellipse cx="78" cy="152" rx="6" ry="4" fill="#4a4543"/>
+          <ellipse cx="122" cy="152" rx="6" ry="4" fill="#4a4543"/>
+          <path d="M52 132 Q60 140 72 136 M148 132 Q140 140 128 136 M70 80 Q100 72 130 80" stroke="#6f6a67" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h3 class="animal-name">Rhino</h3>
+        <p class="animal-motto">Armoured guardian</p>
+      </div>
+
+      <!-- BUFFALO -->
+      <div class="face-card">
+        <svg class="animal-face" viewBox="0 0 200 200" width="156" height="156" role="img" aria-label="Illustrated buffalo face">
+          <circle cx="100" cy="100" r="98" fill="#d8d0c2"/>
+          <!-- Curved horns with pale tips -->
+          <path d="M58 70 Q8 74 14 26" stroke="#2a2623" stroke-width="15" fill="none" stroke-linecap="round"/>
+          <path d="M142 70 Q192 74 186 26" stroke="#2a2623" stroke-width="15" fill="none" stroke-linecap="round"/>
+          <path d="M14 36 L14 24" stroke="#d9d3c6" stroke-width="7" stroke-linecap="round"/>
+          <path d="M186 36 L186 24" stroke="#d9d3c6" stroke-width="7" stroke-linecap="round"/>
+          <!-- Ears -->
+          <ellipse cx="34" cy="100" rx="22" ry="10" transform="rotate(25 34 100)" fill="#3a342f"/>
+          <ellipse cx="166" cy="100" rx="22" ry="10" transform="rotate(-25 166 100)" fill="#3a342f"/>
+          <!-- Head and the heavy horn boss across the forehead -->
+          <ellipse cx="100" cy="112" rx="48" ry="56" fill="#3a342f"/>
+          <path d="M48 76 Q100 36 152 76 Q150 96 100 90 Q50 96 48 76 Z" fill="#1f1c1a"/>
+          <!-- Muzzle, nostrils, eyes and mouth -->
+          <ellipse cx="100" cy="152" rx="32" ry="26" fill="#5b4a40"/>
+          <ellipse cx="86" cy="150" rx="6" ry="8" fill="#1a1412"/>
+          <ellipse cx="114" cy="150" rx="6" ry="8" fill="#1a1412"/>
+          <circle cx="76" cy="106" r="6" fill="#e8d9b0"/>
+          <circle cx="124" cy="106" r="6" fill="#e8d9b0"/>
+          <circle cx="76" cy="106" r="3" fill="#1a1412"/>
+          <circle cx="124" cy="106" r="3" fill="#1a1412"/>
+          <path d="M84 168 Q100 176 116 168" stroke="#2a1e18" stroke-width="3" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h3 class="animal-name">Buffalo</h3>
+        <p class="animal-motto">Strength in the herd</p>
+      </div>
+
+    </div>
+
+    <p class="cover-description">
+      The Big Five are the lion, the leopard, the elephant, the rhino and the buffalo, the five
+      animals every safari traveller dreams of meeting. Step inside to follow their trails across
+      four countries.
+    </p>
+
+    <a class="enter-button" href="homepage.html">Enter the Journal</a>
+
+          <div class="student-details">
+      Programming Assignment Unit 2<br>
+      Student name : Steve Sagasi<br>
+      Student ID : C110755763<br>
+      Course name : Web Programming 1 - AY2027-T2<br>
+      Instructor : Meghnesh Jayswal<br>
+      Date of submission : 25 November 2026
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>East Africa Safari Journal | Home</title>
+
+  <style>
+    /* Smooth scrolling makes each number block glide to its destination instead of snapping, which feels more polished. */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Page foundation. A warm sand background and a serif font give the journal a field notebook feel. */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #fbf3e4;
+      color: #3b2f2f;
+    }
+
+    /* The header acts as the masthead that welcomes every visitor. */
+    .site-header {
+      background-color: #3b2314;
+      color: #ffe9b8;
+      text-align: center;
+      padding: 28px 16px 18px 16px;
+    }
+    .site-header h1 {
+      margin: 0 0 6px 0;
+      font-size: 38px;
+      letter-spacing: 1px;
+    }
+    .site-header p {
+      margin: 0;
+      font-style: italic;
+      color: #f4c987;
+    }
+
+    /* Simple navigation so readers can move between the pages of the blog. */
+    .site-navigation {
+      background-color: #d2691e;
+      text-align: center;
+      padding: 10px 0;
+    }
+    .site-navigation a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 18px;
+    }
+    .site-navigation a:hover {
+      text-decoration: underline;
+    }
+
+    .page-content {
+      width: 85%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 0 40px 0;
+    }
+
+    .welcome-note {
+      font-size: 17px;
+      line-height: 1.6;
+    }
+
+    /* Number blocks. Each block has its own background colour so a reader can tell the four regions apart at a glance. */
+    .number-block-row {
+      margin: 22px 0 10px 0;
+      text-align: center;
+    }
+    .number-block {
+      display: inline-block;
+      width: 84px;
+      height: 84px;
+      line-height: 84px;
+      margin: 8px 14px;
+      border-radius: 50%;
+      color: #ffffff;
+      font-size: 34px;
+      font-weight: bold;
+      text-decoration: none;
+      text-align: center;
+      border: 4px solid #ffffff;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+      -webkit-transition: all 0.25s ease;
+      transition: all 0.25s ease;
+    }
+    .block-one   { background-color: #d2691e; }  /* Kenya, burnt orange of the savanna sunset */
+    .block-two   { background-color: #2e8b57; }  /* Tanzania, deep green of the Serengeti plains */
+    .block-three { background-color: #6a3d9a; }  /* Uganda, royal purple of the misty gorilla forest */
+    .block-four  { background-color: #1f77b4; }  /* Rwanda, lake blue of the thousand hills */
+
+    /* Hover effect. The block grows, glows and tilts slightly to invite a click.
+       The focus selector gives keyboard users the same feedback when they tab onto a block. */
+    .number-block:hover,
+    .number-block:focus {
+      -webkit-transform: scale(1.18) rotate(-6deg);
+      transform: scale(1.18) rotate(-6deg);
+      box-shadow: 0 0 18px 6px rgba(255, 193, 7, 0.85);
+      border-color: #ffd54f;
+    }
+
+    .block-caption {
+      text-align: center;
+      font-size: 14px;
+      color: #7a6652;
+      margin-bottom: 18px;
+    }
+
+    /* Destination sections that the number blocks jump to. */
+    .destination-section {
+      background-color: #ffffff;
+      border-left: 8px solid #d9c3a0;
+      border-radius: 6px;
+      padding: 14px 22px 18px 22px;
+      margin-top: 24px;
+    }
+
+    /* The :target rule lights up whichever section the visitor just jumped to. */
+    .destination-section:target {
+      background-color: #fff6d6;
+      border-left-color: #ff9800;
+    }
+
+    /* Colour hierarchy. Region heading, park names and attractions each get their own colour and weight. */
+    .region-heading {
+      font-size: 28px;
+      color: #b8470f;
+      border-bottom: 2px dashed #e0b88a;
+      padding-bottom: 6px;
+      margin-top: 4px;
+    }
+    .park-list > li {
+      font-size: 19px;
+      font-weight: bold;
+      color: #1b6b45;
+      margin-top: 12px;
+    }
+    .attraction-list {
+      margin-top: 6px;
+    }
+    .attraction-list > li {
+      font-size: 16px;
+      font-weight: normal;
+      font-style: italic;
+      color: #7b3f98;
+      margin-top: 3px;
+    }
+
+    .back-to-top {
+      font-size: 14px;
+    }
+    .back-to-top a {
+      color: #b8470f;
+    }
+
+    .site-footer {
+      background-color: #3b2314;
+      color: #f4c987;
+      text-align: center;
+      padding: 14px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Masthead -->
+  <div class="site-header" id="top-of-page">
+    <h1>East Africa Safari Journal</h1>
+    <p>Four countries, four wild worlds, one unforgettable journey</p>
+  </div>
+
+  <!-- The Cover link lets readers return to the Big Five cover page. -->
+  <div class="site-navigation">
+    <a href="cover.html">Cover</a>
+    <a href="homepage.html">Home</a>
+    <a href="travel_stories.html">Travel Stories</a>
+  </div>
+
+  <div class="page-content">
+
+    <p class="welcome-note">
+      Karibu, which means welcome in Swahili. Pick a number below and the page will carry you
+      straight to the national parks of that country. Start with Kenya, the birthplace of the
+      modern safari, then wander south and west through Tanzania, Uganda and Rwanda.
+    </p>
+
+    <!-- Number blocks. Each one is an anchor pointing at the id of its destination section. -->
+    <div class="number-block-row">
+      <a class="number-block block-one"   href="#destination-kenya"    title="Kenya">1</a>
+      <a class="number-block block-two"   href="#destination-tanzania" title="Tanzania">2</a>
+      <a class="number-block block-three" href="#destination-uganda"   title="Uganda">3</a>
+      <a class="number-block block-four"  href="#destination-rwanda"   title="Rwanda">4</a>
+    </div>
+    <p class="block-caption">Click a number to jump to its destination</p>
+
+    <!-- Destination 1 Kenya. Ordered list for parks, nested unordered list for attractions. -->
+    <div class="destination-section" id="destination-kenya">
+      <h2 class="region-heading">Destination 1 Kenya</h2>
+      <ol class="park-list">
+        <li>Maasai Mara National Reserve
+          <ul class="attraction-list">
+            <li>Mara River Crossing</li>
+            <li>Hot Air Balloon Sunrise</li>
+            <li>Big Cat Territory</li>
+          </ul>
+        </li>
+        <li>Amboseli National Park
+          <ul class="attraction-list">
+            <li>Elephant Herds Beneath Kilimanjaro</li>
+            <li>Observation Hill</li>
+            <li>Enkongo Narok Swamp</li>
+          </ul>
+        </li>
+        <li>Tsavo National Parks
+          <ul class="attraction-list">
+            <li>Mzima Springs</li>
+            <li>The Red Elephants of Tsavo East</li>
+            <li>Lugard Falls</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="back-to-top"><a href="#top-of-page">Back to the top</a></p>
+    </div>
+
+    <!-- Destination 2 Tanzania -->
+    <div class="destination-section" id="destination-tanzania">
+      <h2 class="region-heading">Destination 2 Tanzania</h2>
+      <ol class="park-list">
+        <li>Serengeti National Park
+          <ul class="attraction-list">
+            <li>Great Migration Plains</li>
+            <li>Seronera River Valley</li>
+            <li>Grumeti River Crossings</li>
+          </ul>
+        </li>
+        <li>Ngorongoro Conservation Area
+          <ul class="attraction-list">
+            <li>Crater Floor Game Drive</li>
+            <li>Lerai Forest</li>
+            <li>Olduvai Gorge</li>
+          </ul>
+        </li>
+        <li>Tarangire National Park
+          <ul class="attraction-list">
+            <li>Ancient Baobab Groves</li>
+            <li>Elephant Gatherings</li>
+            <li>Silale Swamp</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="back-to-top"><a href="#top-of-page">Back to the top</a></p>
+    </div>
+
+    <!-- Destination 3 Uganda -->
+    <div class="destination-section" id="destination-uganda">
+      <h2 class="region-heading">Destination 3 Uganda</h2>
+      <ol class="park-list">
+        <li>Bwindi Impenetrable National Park
+          <ul class="attraction-list">
+            <li>Mountain Gorilla Trekking</li>
+            <li>Buhoma Sector</li>
+            <li>Batwa Cultural Experience</li>
+          </ul>
+        </li>
+        <li>Queen Elizabeth National Park
+          <ul class="attraction-list">
+            <li>Kazinga Channel Boat Cruise</li>
+            <li>Tree Climbing Lions of Ishasha</li>
+            <li>Kyambura Gorge</li>
+          </ul>
+        </li>
+        <li>Murchison Falls National Park
+          <ul class="attraction-list">
+            <li>Top of the Falls</li>
+            <li>Nile Delta Boat Safari</li>
+            <li>Buligi Game Tracks</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="back-to-top"><a href="#top-of-page">Back to the top</a></p>
+    </div>
+
+    <!-- Destination 4 Rwanda -->
+    <div class="destination-section" id="destination-rwanda">
+      <h2 class="region-heading">Destination 4 Rwanda</h2>
+      <ol class="park-list">
+        <li>Volcanoes National Park
+          <ul class="attraction-list">
+            <li>Mountain Gorilla Trekking</li>
+            <li>Golden Monkey Tracking</li>
+            <li>Dian Fossey Hike</li>
+          </ul>
+        </li>
+        <li>Akagera National Park
+          <ul class="attraction-list">
+            <li>Savannah Game Drive</li>
+            <li>Lake Ihema Boat Trip</li>
+            <li>Birdlife of the Papyrus Swamps</li>
+          </ul>
+        </li>
+        <li>Nyungwe Forest National Park
+          <ul class="attraction-list">
+            <li>Canopy Walkway</li>
+            <li>Chimpanzee Trekking</li>
+            <li>Misty Tea Plantation Views</li>
+          </ul>
+        </li>
+      </ol>
+      <p class="back-to-top"><a href="#top-of-page">Back to the top</a></p>
+    </div>
+
+  </div>
+
+  <div class="site-footer">
+    East Africa Safari Journal, a Unit 2 web development project
+  </div>
+
+</body>
+</html>

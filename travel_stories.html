@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>East Africa Safari Journal | Travel Stories</title>
+
+  <style>
+    /* Smooth scrolling makes each picture glide to its story instead of snapping, which feels more polished. */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background-color: #fbf3e4;
+      color: #3b2f2f;
+    }
+
+    .site-header {
+      background-color: #3b2314;
+      color: #ffe9b8;
+      text-align: center;
+      padding: 28px 16px 18px 16px;
+    }
+    .site-header h1 {
+      margin: 0 0 6px 0;
+      font-size: 36px;
+    }
+    .site-header p {
+      margin: 0;
+      font-style: italic;
+      color: #f4c987;
+    }
+
+    .site-navigation {
+      background-color: #d2691e;
+      text-align: center;
+      padding: 10px 0;
+    }
+    .site-navigation a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 18px;
+    }
+    .site-navigation a:hover {
+      text-decoration: underline;
+    }
+
+    .page-content {
+      width: 85%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 0 40px 0;
+    }
+
+    .page-title {
+      color: #b8470f;
+      font-size: 30px;
+      text-align: center;
+    }
+    .page-intro {
+      text-align: center;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    /* Destination table. Colourful borders, padded cells and bold headers keep the layout easy to scan. */
+    .destination-table {
+      margin: 22px auto;
+      border-collapse: collapse;
+      border: 4px solid #d2691e;
+      background-color: #ffffff;
+    }
+    .destination-table th {
+      background-color: #1b6b45;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 18px;
+      padding: 14px 24px;
+      border: 3px solid #f2a33a;
+    }
+    .destination-table td {
+      padding: 18px 24px;
+      text-align: center;
+      vertical-align: middle;
+      border: 3px solid #2e9fa6;
+    }
+
+    /* Alternating row colours so the eye can follow each row across the table. */
+    .destination-table tr:nth-child(odd) td {
+      background-color: #fff3d9;
+    }
+    .destination-table tr:nth-child(even) td {
+      background-color: #e3f4ee;
+    }
+
+    .destination-name {
+      font-size: 19px;
+      font-weight: bold;
+      color: #7b3f98;
+    }
+    .destination-country {
+      font-size: 14px;
+      font-style: italic;
+      color: #7a6652;
+    }
+
+    /* Gallery images fade when hovered, which signals that they are clickable.
+       object-fit keeps real photos from looking squashed inside the fixed frame. */
+    .attraction-image {
+      width: 300px;
+      height: 210px;
+      object-fit: cover;
+      border: 3px solid #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      opacity: 1;
+      -webkit-transition: opacity 0.3s ease;
+      transition: opacity 0.3s ease;
+    }
+    .attraction-image:hover {
+      opacity: 0.55;
+    }
+
+    .click-hint {
+      text-align: center;
+      font-size: 14px;
+      color: #7a6652;
+    }
+
+    /* Story sections at the bottom of the page. The image links jump here. */
+    .story-section {
+      background-color: #ffffff;
+      border-left: 8px solid #d9c3a0;
+      border-radius: 6px;
+      padding: 14px 22px 18px 22px;
+      margin-top: 22px;
+      line-height: 1.6;
+    }
+    .story-section:target {
+      background-color: #fff6d6;
+      border-left-color: #ff9800;
+    }
+    .story-section h2 {
+      color: #b8470f;
+      margin-top: 4px;
+    }
+    .back-to-table a {
+      color: #1b6b45;
+      font-weight: bold;
+    }
+    .source-note {
+      font-size: 13px;
+      color: #7a6652;
+    }
+    .source-note a {
+      color: #1b6b45;
+    }
+
+    .site-footer {
+      background-color: #3b2314;
+      color: #f4c987;
+      text-align: center;
+      padding: 14px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+
+<body id="top-of-page">
+
+  <div class="site-header">
+    <h1>East Africa Safari Journal</h1>
+    <p>Stories from the plains, the craters and the cloud forests</p>
+  </div>
+
+  <!-- The Cover link lets readers return to the Big Five cover page. -->
+  <div class="site-navigation">
+    <a href="cover.html">Cover</a>
+    <a href="homepage.html">Home</a>
+    <a href="travel_stories.html">Travel Stories</a>
+  </div>
+
+  <div class="page-content">
+
+    <h2 class="page-title">Travel Destinations</h2>
+    <p class="page-intro">Three scenes that every safari dreamer should see once.</p>
+
+    <!-- Table with destination names on the left and linked attraction images on the right. -->
+    <table class="destination-table">
+      <tr>
+        <th>Destination</th>
+        <th>Attraction</th>
+      </tr>
+      <tr>
+        <td>
+          <span class="destination-name">Amboseli Elephants</span><br>
+          <span class="destination-country">Kenya</span>
+        </td>
+        <td>
+          <a href="#story-elephant">
+            <img class="attraction-image" src="images/elephant.webp"
+                 alt="An African elephant raising its trunk on the savanna">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <span class="destination-name">Maasai Mara Lions</span><br>
+          <span class="destination-country">Kenya</span>
+        </td>
+        <td>
+          <a href="#story-lion">
+            <img class="attraction-image" src="images/lion.webp"
+                 alt="A lion resting on the Maasai Mara plains">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <span class="destination-name">Ngorongoro Rhinos</span><br>
+          <span class="destination-country">Tanzania</span>
+        </td>
+        <td>
+          <a href="#story-rhino">
+            <img class="attraction-image" src="images/rhino.webp"
+                 alt="A rhino standing in open grassland">
+          </a>
+        </td>
+      </tr>
+    </table>
+    <p class="click-hint">Click any picture to read its story at the bottom of the page</p>
+
+    <!-- Story sections. Each id matches the anchor on its image above. -->
+    <div class="story-section" id="story-elephant">
+      <h2>The Elephants of Amboseli</h2>
+      <p>
+        At the foot of Mount Kilimanjaro, the plains of Amboseli National Park in Kenya are famous
+        for their elephant herds. Families wade through swamp grass, spray themselves with dust and
+        move with a slow, gentle confidence. Seeing a tusker with the snowy peak behind him is a
+        picture a traveller never forgets.
+      </p>
+      <p class="source-note">Photo credit goes here, with the website name and link</p>
+      <p class="back-to-table"><a href="#top-of-page">Back to the table</a></p>
+    </div>
+
+    <div class="story-section" id="story-lion">
+      <h2>The Lions of the Maasai Mara</h2>
+      <p>
+        The golden grass of the Maasai Mara hides some of the richest big cat country in Africa.
+        Lion prides rest in the shade by day and wake at dusk, when the plains fill with low roars.
+        Early morning drives give visitors the best chance to meet a pride before the heat arrives.
+      </p>
+      <p class="source-note">Photo credit goes here, with the website name and link</p>
+      <p class="back-to-table"><a href="#top-of-page">Back to the table</a></p>
+    </div>
+
+    <div class="story-section" id="story-rhino">
+      <h2>The Rhinos of Ngorongoro</h2>
+      <p>
+        Inside Tanzania's Ngorongoro Crater, wide grassland and a shallow lake create a natural
+        sanctuary for wildlife, including the rare black rhino. Rangers guard these animals closely,
+        and seeing one from a safari vehicle is a privilege that reminds travellers why
+        conservation matters.
+      </p>
+      <p class="source-note">Photo credit goes here, with the website name and link</p>
+      <p class="back-to-table"><a href="#top-of-page">Back to the table</a></p>
+    </div>
+
+  </div>
+
+  <div class="site-footer">
+    East Africa Safari Journal, a Unit 2 web development project
+  </div>
+
+</body>
+</html>
